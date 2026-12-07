@@ -1,0 +1,20 @@
+{
+  "name": "threadloop",
+  "package": "threadloop",
+  "version": "1.0.0",
+  "title": "مكتبة threadloop — مكتبة threadloop للغة APL للغة APL",
+  "description": "مكتبة threadloop للغة APL. كلمات عربية للغة APL تلف حزمة threadloop.",
+  "entry": "threadloop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "threadloop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "threadloop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-threadloop"
+}
